@@ -15,6 +15,11 @@ public class Student {
            System.out.println("I attend Classes everyday.");
       }
       void giveExam(){
-           System.out.println("I passed all exams with good grades");
+          System.out.println(name + " successfully completed the exams.");
+      }
+      void celebrateBirthday(){
+           age+=1;
+           System.out.println("Happy Birthday "+name+"!"+
+                   " You are now "+age+" years old.");
       }
 }

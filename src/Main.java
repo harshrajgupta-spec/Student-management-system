@@ -35,6 +35,8 @@ public class Main {
            s1.study();
            s1.attendClass();
            s1.giveExam();
+           System.out.println("**Birthday Bang**");
+           s1.celebrateBirthday();
 
            System.out.println();
 
@@ -42,6 +44,8 @@ public class Main {
            s2.study();
            s2.attendClass();
            s2.giveExam();
+           System.out.println("**Birthday Bang**");
+           s2.celebrateBirthday();
 
            System.out.println();
 
@@ -49,6 +53,8 @@ public class Main {
            s3.study();
            s3.attendClass();
            s3.giveExam();
+           System.out.println("**Birthday Bang**");
+           s3.celebrateBirthday();
 
            System.out.println();
 
@@ -56,6 +62,8 @@ public class Main {
            s4.study();
            s4.attendClass();
            s4.giveExam();
+           System.out.println("**Birthday Bang**");
+           s4.celebrateBirthday();
 
 
     }
